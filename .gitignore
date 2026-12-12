@@ -6,4 +6,11 @@ dist/
 *.egg-info/
 .venv/
 venv/
-.env
+
+# Environment variables & secrets (added by GitHub Guardian)
+*.env
+!.env.example
+!.env.sample
+.envrc
+config.bat
+node_modules
