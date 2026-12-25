@@ -18,6 +18,9 @@ class AppConfig:
     opacity: float = 0.94
     use_bits: bool = False
     refresh_ms: int = 1000
+    show_ram: bool = True
+    show_gpu: bool = True
+    show_net: bool = True
 
 
 def get_config_path() -> Path:
